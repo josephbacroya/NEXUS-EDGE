@@ -1,6 +1,6 @@
 # Nexus-Edge Mapper
 
-A cyberpunk-inspired real-time geospatial telemetry dashboard demonstrating advanced computer engineering concepts including edge computing, binary stream processing, and low-overhead networking.
+Real-time geospatial telemetry dashboard demonstrating advanced computer engineering concepts including edge computing, binary stream processing, and low-overhead networking.
 
 created by : Joseph Bacroya - 4th Year Computer Engineering Student from University of Batangas Lipa City
 
